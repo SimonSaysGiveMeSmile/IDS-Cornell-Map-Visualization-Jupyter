@@ -1,0 +1,19 @@
+# IDS-Cornell-Virtual-City
+
+> A Python Jupyter notebook that draws a 2D urban road map for autonomous vehicles (the IDS Cornell scaled virtual city) from CSV files: straight road segments, curved arcs (clockwise or counter-clockwise) and the nodes that connect them. It plots the road network graph with matplotlib.
+
+- What it is: road network / map visualization for a scaled self-driving car city model
+- Stack: Python, Jupyter Notebook, pandas, numpy, matplotlib
+- Data: NewLines.csv (segments), NewArcs.csv (arcs), Nodes.csv (nodes and connections)
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/IDS-Cornell-Map-Visualization-Jupyter/blob/main/README.md): what it does, data file formats, how to run
+- [Map Visualization notebook](https://github.com/SimonSaysGiveMeSmile/IDS-Cornell-Map-Visualization-Jupyter/blob/main/Map%20Visualization.ipynb)
+
+## Optional
+
+- [NewLines.csv](https://github.com/SimonSaysGiveMeSmile/IDS-Cornell-Map-Visualization-Jupyter/blob/main/NewLines.csv)
+- [NewArcs.csv](https://github.com/SimonSaysGiveMeSmile/IDS-Cornell-Map-Visualization-Jupyter/blob/main/NewArcs.csv)
+- [Nodes.csv](https://github.com/SimonSaysGiveMeSmile/IDS-Cornell-Map-Visualization-Jupyter/blob/main/Nodes.csv)
+- [Photo of the scaled city model](https://github.com/SimonSaysGiveMeSmile/IDS-Cornell-Map-Visualization-Jupyter/blob/main/Scaled%20City%20Map%20Model.jpg)
